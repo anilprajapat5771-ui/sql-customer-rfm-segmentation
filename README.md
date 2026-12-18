@@ -89,4 +89,4 @@ python run_demo.py             # generates data/*.csv on first run
 SQL (MySQL 8 syntax) · SQLite · Python
 
 ---
-**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-56a885191)
+**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-data)
